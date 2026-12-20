@@ -42,15 +42,27 @@ Nuvora menggabungkan beberapa kebutuhan pembayaran dalam satu antarmuka, yaitu p
 <img width="1897" height="973" alt="image" src="https://github.com/user-attachments/assets/0a4650e8-bd8a-42b7-b5e0-596240500c90" />
 
 [Konfirmasi Pembayaran]
+
+
+
+
 <img width="677" height="827" alt="image" src="https://github.com/user-attachments/assets/2d687ef1-cc4c-4cd6-afdc-dce7141b2f2f" />
 
 [Metode Pembayaran - QRIS]
 <img width="1383" height="702" alt="image" src="https://github.com/user-attachments/assets/a43cd27f-a7e5-4aa1-8747-fd1d917c6653" />
 
 [Riwayat Pembayaran]
+
+
+
+
 <img width="655" height="650" alt="image" src="https://github.com/user-attachments/assets/f0908a75-30d0-49f9-991e-4067671b54a8" />
 
 [Cetak Struk]
+
+
+
+
 <img width="543" height="838" alt="image" src="https://github.com/user-attachments/assets/33ab4e54-5193-4c50-8cce-348d9dbd9f45" />
 
 [Riwayat Transaksi]
