@@ -328,28 +328,47 @@ function openBalanceTopup(){
     <div class="balance-topup-options">
       ${[50000,100000,200000,500000,1000000].map(n=>`<button type="button" class="balance-option ${n===selectedBalanceAmount?"selected":""}" data-balance-amount="${n}">${rupiah(n)}</button>`).join("")}
     </div>
-    <label for="customBalanceAmount">Atau masukkan nominal sendiri</label>
-    <input id="customBalanceAmount" inputmode="numeric" autocomplete="off" placeholder="Minimal Rp10.000">
+    <label for="customBalanceAmount" class="custom-balance-label">Atau masukkan nominal sendiri</label>
+    <input
+      id="customBalanceAmount"
+      type="text"
+      inputmode="numeric"
+      pattern="[0-9]*"
+      autocomplete="off"
+      spellcheck="false"
+      placeholder="Contoh: 75000"
+      aria-describedby="balanceTopupHint balanceTopupError"
+    >
+    <p class="custom-balance-hint" id="balanceTopupHint">Minimal Rp10.000 · Maksimal Rp10.000.000</p>
     <p class="field-error" id="balanceTopupError" role="alert"></p>
-    <button class="primary-btn full" id="confirmBalanceTopup">Tambah saldo sekarang <span>→</span></button>
+    <button class="primary-btn full" id="confirmBalanceTopup" type="button">Tambah saldo sekarang <span>→</span></button>
     <p class="modal-sub balance-demo-note"><i class="fa-solid fa-circle-info"></i> Fitur ini hanya simulasi. Saldo tidak berasal dari transfer atau uang sungguhan.</p>`;
+
+  const customInput=$("#customBalanceAmount");
+  const errorEl=$("#balanceTopupError");
+
   $$("[data-balance-amount]").forEach(button=>button.addEventListener("click",()=>{
     selectedBalanceAmount=Number(button.dataset.balanceAmount);
-    $("#customBalanceAmount").value="";
-    $("#balanceTopupError").textContent="";
+    customInput.value="";
+    errorEl.textContent="";
     $$("[data-balance-amount]").forEach(item=>item.classList.toggle("selected",item===button));
   }));
-  $("#customBalanceAmount").addEventListener("input",event=>{
-    const digits=event.target.value.replace(/\D/g,"");
-    event.target.value=digits;
-    selectedBalanceAmount=Number(digits)||0;
+
+  customInput.addEventListener("input",()=>{
+    const digits=customInput.value.replace(/\D/g,"").slice(0,8);
+    customInput.value=digits;
+    selectedBalanceAmount=digits===""?0:Number(digits);
     $$("[data-balance-amount]").forEach(item=>item.classList.remove("selected"));
-    $("#balanceTopupError").textContent="";
+    errorEl.textContent="";
   });
+
   $("#confirmBalanceTopup").addEventListener("click",()=>{
-    const amount=selectedBalanceAmount;
+    // Read directly from the input at confirmation time to avoid stale state.
+    const raw=customInput.value.trim();
+    const amount=raw===""?selectedBalanceAmount:Number(raw.replace(/\D/g,""));
     if(!Number.isFinite(amount)||amount<10000||amount>10000000){
-      $("#balanceTopupError").textContent="Masukkan nominal antara Rp10.000 sampai Rp10.000.000.";
+      errorEl.textContent="Masukkan nominal antara Rp10.000 sampai Rp10.000.000.";
+      customInput.focus();
       return;
     }
     balance+=amount;
@@ -359,9 +378,9 @@ function openBalanceTopup(){
     closeModal();
     toast(`Saldo simulasi berhasil ditambah ${rupiah(amount)}.`);
   });
+
   openModal();
 }
-
 function openModal(){$("#modalBackdrop").classList.add("show");$("#modalBackdrop").setAttribute("aria-hidden","false");$("#closeModal").focus()}
 function closeModal(){if(isProcessing)return;if(qrisTimer){clearInterval(qrisTimer);qrisTimer=null}$("#modalBackdrop").classList.remove("show");$("#modalBackdrop").setAttribute("aria-hidden","true")}
 $("#closeModal").addEventListener("click",closeModal);$("#modalBackdrop").addEventListener("click",e=>{if(e.target===$("#modalBackdrop"))closeModal()});document.addEventListener("keydown",e=>{if(e.key==="Escape")closeModal()});
