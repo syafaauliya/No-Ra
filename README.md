@@ -28,17 +28,21 @@ Nuvora menggabungkan beberapa kebutuhan pembayaran dalam satu antarmuka, yaitu p
 ### Tampilan Desktop
 
 [Dashboard]
+
 <img width="1880" height="941" alt="image" src="https://github.com/user-attachments/assets/efc2a25e-37f4-4856-b68f-a1b080e812a6" />
 
 [Profil Pengguna]
+
 <img width="1882" height="937" alt="image" src="https://github.com/user-attachments/assets/43388801-8e54-4ccf-ac3e-55432b1731d7" />
 
 
 [Tagihan - Listrik]
+
 <img width="1908" height="938" alt="image" src="https://github.com/user-attachments/assets/fec9acbf-c749-4370-b7a2-4e7e6533db03" />
 
 
 [Cek Tagihan]
+
 <img width="1897" height="973" alt="image" src="https://github.com/user-attachments/assets/0a4650e8-bd8a-42b7-b5e0-596240500c90" />
 
 [Konfirmasi Pembayaran]
@@ -49,6 +53,7 @@ Nuvora menggabungkan beberapa kebutuhan pembayaran dalam satu antarmuka, yaitu p
 <img width="677" height="827" alt="image" src="https://github.com/user-attachments/assets/2d687ef1-cc4c-4cd6-afdc-dce7141b2f2f" />
 
 [Metode Pembayaran - QRIS]
+
 <img width="1383" height="702" alt="image" src="https://github.com/user-attachments/assets/a43cd27f-a7e5-4aa1-8747-fd1d917c6653" />
 
 [Riwayat Pembayaran]
@@ -66,9 +71,11 @@ Nuvora menggabungkan beberapa kebutuhan pembayaran dalam satu antarmuka, yaitu p
 <img width="543" height="838" alt="image" src="https://github.com/user-attachments/assets/33ab4e54-5193-4c50-8cce-348d9dbd9f45" />
 
 [Riwayat Transaksi]
+
 <img width="1743" height="957" alt="image" src="https://github.com/user-attachments/assets/f59b6471-9692-4e56-b465-dbaf69fa7b54" />
 
 [Statistik Transaksi]
+
 <img width="1755" height="967" alt="image" src="https://github.com/user-attachments/assets/c680d3c5-f68c-4127-9a28-3228d3ddeddb" />
 
 
