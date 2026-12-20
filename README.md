@@ -28,31 +28,37 @@ Nuvora menggabungkan beberapa kebutuhan pembayaran dalam satu antarmuka, yaitu p
 ### Tampilan Desktop
 
 [Dashboard]
-<img width="1918" height="1022" alt="image" src="https://github.com/user-attachments/assets/6f86e678-9463-4a12-8f7f-e1d7fe5ab7cf" />
+<img width="1880" height="941" alt="image" src="https://github.com/user-attachments/assets/efc2a25e-37f4-4856-b68f-a1b080e812a6" />
+
+[Profil Pengguna]
+<img width="1882" height="937" alt="image" src="https://github.com/user-attachments/assets/43388801-8e54-4ccf-ac3e-55432b1731d7" />
+
 
 [Tagihan - Listrik]
-<img width="1910" height="967" alt="image" src="https://github.com/user-attachments/assets/b759f6f3-7ce7-45c6-b959-b9d0b4588e8c" />
+<img width="1908" height="938" alt="image" src="https://github.com/user-attachments/assets/fec9acbf-c749-4370-b7a2-4e7e6533db03" />
+
 
 [Cek Tagihan]
-<img width="1900" height="962" alt="image" src="https://github.com/user-attachments/assets/27c336e3-b1fe-4808-a224-d3543f929676" />
+<img width="1897" height="973" alt="image" src="https://github.com/user-attachments/assets/0a4650e8-bd8a-42b7-b5e0-596240500c90" />
 
-[Metode Pembayaran]
-<img width="1900" height="947" alt="image" src="https://github.com/user-attachments/assets/e391b184-183b-4d66-ba1b-176751af452d" />
-<img width="1892" height="983" alt="image" src="https://github.com/user-attachments/assets/1f3e799c-d608-4059-ad98-4600d4649f59" />
-<img width="1893" height="942" alt="image" src="https://github.com/user-attachments/assets/0b327232-24e1-405c-9605-f430aa2bd08a" />
+[Konfirmasi Pembayaran]
+<img width="677" height="827" alt="image" src="https://github.com/user-attachments/assets/2d687ef1-cc4c-4cd6-afdc-dce7141b2f2f" />
+
+[Metode Pembayaran - QRIS]
+<img width="1383" height="702" alt="image" src="https://github.com/user-attachments/assets/a43cd27f-a7e5-4aa1-8747-fd1d917c6653" />
+
+[Riwayat Pembayaran]
+<img width="655" height="650" alt="image" src="https://github.com/user-attachments/assets/f0908a75-30d0-49f9-991e-4067671b54a8" />
 
 [Cetak Struk]
-
-
-
-
-<img width="535" height="867" alt="image" src="https://github.com/user-attachments/assets/ebf5214b-2685-483e-bca0-4e36a5e385ef" />
+<img width="543" height="838" alt="image" src="https://github.com/user-attachments/assets/33ab4e54-5193-4c50-8cce-348d9dbd9f45" />
 
 [Riwayat Transaksi]
-<img width="1895" height="950" alt="image" src="https://github.com/user-attachments/assets/354c1c62-5ae3-498a-a127-eb25b292fe62" />
+<img width="1743" height="957" alt="image" src="https://github.com/user-attachments/assets/f59b6471-9692-4e56-b465-dbaf69fa7b54" />
 
 [Statistik Transaksi]
-<img width="1893" height="941" alt="image" src="https://github.com/user-attachments/assets/35ca6701-59fc-4600-a637-5e0eb88a1243" />
+<img width="1755" height="967" alt="image" src="https://github.com/user-attachments/assets/c680d3c5-f68c-4127-9a28-3228d3ddeddb" />
+
 
 
 ### Tampilan Mobile
