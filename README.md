@@ -242,7 +242,7 @@ Gunakan data berikut untuk mencoba fitur simulasi.
 
 **Link demo:** [Nuvora — GitHub Pages](https://github.com/syafaauliya/No-Ra)
 
-**Repository:** [UAS-Pemrograman-Web-Nuvora](https://github.com/syafaauliya/UAS-Pemrograman-Web-Nuvora)
+**Repository:** [UAS-Pemrograman-Web-Nuvora](
 
 ## Video Demo Singkat
 
