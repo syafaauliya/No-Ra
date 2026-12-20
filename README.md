@@ -91,15 +91,53 @@ Nuvora menggabungkan beberapa kebutuhan pembayaran dalam satu antarmuka, yaitu p
 
 
 
-<img width="736" height="1600" alt="image" src="https://github.com/user-attachments/assets/edd8e372-4b1b-4fb3-b761-392e7c26c153" />
+<img width="589" height="1280" alt="image" src="https://github.com/user-attachments/assets/4c325224-8c47-4931-8123-fdd3172721f9" />
+
+
+
+
+[Profil Pengguna]
+
+
+
+<img width="589" height="1280" alt="image" src="https://github.com/user-attachments/assets/b60def2f-f508-4319-99e1-5317a9e5ce1b" />
+
+[Tambah Saldo]
+
+
+
+<img width="736" height="1600" alt="image" src="https://github.com/user-attachments/assets/f5df81de-50d2-49f9-b9fd-34d053d879f8" />
+
 
 [Tagihan - SPP]
+-> Berdasarkan NIM
 
 
 
 
-<img width="736" height="1600" alt="image" src="https://github.com/user-attachments/assets/65112232-e5da-4e09-9033-aff7938634b8" />
-<img width="736" height="1600" alt="image" src="https://github.com/user-attachments/assets/8e5624e8-21df-4d94-8843-9c2264816a86" />
+<img width="589" height="1280" alt="image" src="https://github.com/user-attachments/assets/78102198-e100-43a2-9040-e236e95e9004" />
+<img width="589" height="1280" alt="image" src="https://github.com/user-attachments/assets/8edbc339-aa0a-4fc9-b901-f3fcf06e27aa" />
+
+
+-> Berdasarkan Kode Tagihan
+
+
+
+<img width="589" height="1280" alt="image" src="https://github.com/user-attachments/assets/3420a41c-81ae-4499-b2c8-908614a2f173" />
+
+
+
+
+
+
+[Cek Pembayaran]
+
+
+
+<img width="589" height="1280" alt="image" src="https://github.com/user-attachments/assets/8a3a6938-62a9-4471-b424-2ce8289384a3" />
+
+
+
 
 [Cek Tagihan]
 
@@ -108,38 +146,41 @@ Nuvora menggabungkan beberapa kebutuhan pembayaran dalam satu antarmuka, yaitu p
 
 <img width="736" height="1600" alt="image" src="https://github.com/user-attachments/assets/f86487e5-7d52-49aa-ba68-8664081dafff" />
 
-[Metode Pembayaran]
+[Konfirmasi Pembayaran]
 
 
 
+<img width="589" height="1280" alt="image" src="https://github.com/user-attachments/assets/7664ca83-6c53-4131-a045-c0f467aec298" />
 
-<img width="736" height="1600" alt="image" src="https://github.com/user-attachments/assets/d27a9cf9-cf44-4183-94fa-ad15c1f48732" />
-<img width="736" height="1600" alt="image" src="https://github.com/user-attachments/assets/c5ad7d88-f477-475b-a4e6-d41831e355f0" />
-<img width="736" height="1600" alt="image" src="https://github.com/user-attachments/assets/319c846d-f061-40f8-b8a3-41fa2ebbc88b" />
+[Metode Pembayaran - VA]
+
+
+
+<img width="589" height="1280" alt="image" src="https://github.com/user-attachments/assets/e976a364-5f79-4d02-96d0-396c2176e315" />
+
+[Riwayat Pembayaran]
+
+
+
+<img width="589" height="1280" alt="image" src="https://github.com/user-attachments/assets/3bd5bad3-d333-4cf0-92ed-8ca9513e9646" />
 
 [Cetak Struk]
 
 
 
-
-<img width="535" height="867" alt="Screenshot 2026-12-19 234921" src="https://github.com/user-attachments/assets/2a052839-49eb-48a8-8aca-6087c7143357" />
-
+<img width="589" height="1280" alt="image" src="https://github.com/user-attachments/assets/1b8651a6-30cf-45f3-9f1b-50bf676cbf66" />
 
 [Riwayat Transaksi]
 
 
 
-
-<img width="736" height="1600" alt="image" src="https://github.com/user-attachments/assets/e51dad96-db02-4d20-888c-3f7b7c20cc83" />
+<img width="589" height="1280" alt="image" src="https://github.com/user-attachments/assets/ce83ecb3-d50c-4db3-9b62-b03a83cb708a" />
 
 [Statistik Transaksi]
 
 
 
-
-<img width="736" height="1600" alt="image" src="https://github.com/user-attachments/assets/7eea0350-0c71-40a9-adc6-4dc471e8cba3" />
-
-
+<img width="589" height="1280" alt="image" src="https://github.com/user-attachments/assets/e4c22e2e-ec9c-46d8-b0c5-d539c56baf62" />
 
 
 ## Fokus Desain
