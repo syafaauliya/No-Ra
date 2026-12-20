@@ -126,26 +126,6 @@ Nuvora menggabungkan beberapa kebutuhan pembayaran dalam satu antarmuka, yaitu p
 <img width="589" height="1280" alt="image" src="https://github.com/user-attachments/assets/3420a41c-81ae-4499-b2c8-908614a2f173" />
 
 
-
-
-
-
-[Cek Pembayaran]
-
-
-
-<img width="589" height="1280" alt="image" src="https://github.com/user-attachments/assets/8a3a6938-62a9-4471-b424-2ce8289384a3" />
-
-
-
-
-[Cek Tagihan]
-
-
-
-
-<img width="736" height="1600" alt="image" src="https://github.com/user-attachments/assets/f86487e5-7d52-49aa-ba68-8664081dafff" />
-
 [Konfirmasi Pembayaran]
 
 
