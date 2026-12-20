@@ -35,6 +35,10 @@ Nuvora menggabungkan beberapa kebutuhan pembayaran dalam satu antarmuka, yaitu p
 
 <img width="1882" height="937" alt="image" src="https://github.com/user-attachments/assets/43388801-8e54-4ccf-ac3e-55432b1731d7" />
 
+[Tambah Saldo]
+
+<img width="1911" height="895" alt="image" src="https://github.com/user-attachments/assets/3480adac-51c4-4abc-bed2-28d4f3df0fac" />
+
 
 [Tagihan - Listrik]
 
